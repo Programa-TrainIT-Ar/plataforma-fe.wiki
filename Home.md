@@ -1,4 +1,4 @@
-# Appbitos
+# Plataforma
 El objetivo de esta wiki es aterraizar todas aquellas reglas explicitas e implicitas de la appbitos. 
 
 # Scope
