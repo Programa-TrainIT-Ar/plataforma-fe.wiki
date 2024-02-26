@@ -112,12 +112,11 @@ Todas las semanas realizar push del código
 -------
 # SPRINT
 ## SPRINT 1
-###Objetivo del Sprint
+### Objetivo del Sprint
 Colocar un resumen del objetivo, cuando definamos el alcance 
 
-Diseño de las pantalla 
+Pantalla Administrativa
 
-![Pantalla Administrativa](https://drive.google.com/file/d/1dxld8Y1P0TbHG4DL2RQRFTqnxP3y4Cdd/view?usp=sharing)
-
+![sp1](https://github.com/Programa-TrainIT-Ar/plataforma/assets/140674082/eeb96751-1b54-4116-9e64-3918a0ae8e42)
 
 
