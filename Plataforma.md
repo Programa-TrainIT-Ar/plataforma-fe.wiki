@@ -2,13 +2,16 @@
 ## Objetivos
 El objetivo general de este proyecto es desarrollar la plataforma administrativa y para participantes del programa TrainIt. Con este proyecto, se desarrollará la intranet del programa y tiene como objetivo:
 
-### Objetivo Final: centralizar en esta intranet, la comunicación, gestión y administración del programa, en resumen: dejar de utilizar Trello, Drive, Slack, WhatsApp. 
+### Objetivo Final
+Centralizar en esta intranet, la comunicación, gestión y administración del programa, en resumen: dejar de utilizar Trello, Drive, Slack, WhatsApp. 
  
-### Objetivo a medio plazo: desarrollar la sección para participantes.
+### Objetivo a medio plazo
+Desarrollar la sección para participantes.
 
-### Objetivo a corto plazo: desarrollar la sección administrativa
+### Objetivo a corto plazo 
+Desarrollar la sección administrativa
 
-Actualmente estamos cubriendo el objetivo de **corto plazo**. 
+* Actualmente estamos cubriendo el objetivo de **corto plazo**. 
 
 
 ## Glosario
