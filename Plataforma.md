@@ -24,6 +24,8 @@ Esta seccion sera un estilo de reddit. En la cual los participantes (y colaborad
 * idiomas (con niveles, experiencia)
 * habilidades tecnicas (con niveles, experiencia, habilidad que quiero mejorar)
 * habilidades blandas (con niveles, experiencia, habilidad que quiero mejorar)
+* habilidades tecnicas dichas por la persona(con niveles, experiencia, habilidad que quiero mejorar)
+* habilidades blandas  dichas por la persona (con niveles, experiencia, habilidad que quiero mejorar)
 * hobbies
 * pais de residencia
 * zona horaria
