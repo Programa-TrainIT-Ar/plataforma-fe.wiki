@@ -13,10 +13,10 @@ Actualmente estamos cubriendo el objetivo de corto plazo.
 La plataforma estará compuesta por diferentes secciones. 
 
 ## Sección Administrativa (Panel Administrador)
-Esta sección esta enfocada a ser utilizada por el equipo administrativo del proyecto (ni los participantes ni los Sr, tendrán acceso a esta sección). El objetivo de esta sección es poder administrar módulos, proyectos  y células y se podrá asignar participantes a los mismos. Un vez los participantes sean asignados a la célula correspondiente esto proveerá acceso a las hilos y conversaciones (ver siguiente sección) relevantes para la célula a la que se encuentra asignado.
+Esta sección está enfocada a ser utilizada por el equipo administrativo del proyecto (ni los participantes ni los Sr, tendrán acceso a esta sección). El objetivo de esta sección es poder administrar módulos, proyectos  y células y se podrá asignar participantes a los mismos. Un vez los participantes sean asignados a la célula correspondiente esto proveerá acceso a las hilos y conversaciones (ver siguiente sección) relevantes para la célula a la que se encuentra asignado.
 
 ## Sección para participantes
-Esta será la sección principal y mas importante de la plataforma ya que será donde los participantes realizaran la mayor parte de la interacción. 
+Esta será la sección principal y más importante de la plataforma ya que será donde los participantes realizarán la mayor parte de la interacción. 
 
 Esta sección será un estilo de reddit. En la cual los participantes (y colaboradores) podrán acceder a diferentes threads/hilos/discusiones de conversación, los cuales tendrán información relevante para el proyecto (videos educativos, discusiones de código, etc). 
 
@@ -27,7 +27,7 @@ Esta sección será un estilo de reddit. En la cual los participantes (y colabor
 * Nombre y apellido
 * fecha de nacimiento
 * email (contacto)
-* teléfono
+* teléfono (WhatsApp)
 * descripción
 * idiomas (con niveles, experiencia)
 * habilidades técnicas (con niveles, experiencia, habilidad que quiero mejorar)
@@ -41,7 +41,7 @@ Esta sección será un estilo de reddit. En la cual los participantes (y colabor
 * estado (activo, expulsado, inactivo)
 * histórico de fecha inicio - fin de participación
 
-* notas, razón por la cual dejo de estar activo, logros (discutirlo con el equipo, puede ser un flag con una nota)
+* notas, razón por la cual dejo de estar activo, logros (discutirlo con el equipo, puede ser un flag con una nota, ejm encontró trabajo si/no)
 
 -------
 # Jerarquía de datos
@@ -68,17 +68,24 @@ Esta sección será un estilo de reddit. En la cual los participantes (y colabor
 
 -------
 # Metodología
-Utilizaremos SCRUM. Sprint de 2 semanas. Las "daily" serán 1 vez a la semana, pero los avances realizados se escribirán en los issues asignados.  
+Utilizamos SCRUM. Sprint de 3 semanas. Las "daily" son de 1 vez a la semana, pero los avances realizados se escriben en los issues asignados.  
 
 # Tecnologías utilizadas
 ## Backend
 colocar lenguaje
 ## Frontend
 colocar lenguaje
+##servidor
 
 # Herramientas utilizadas
-Github: estará el repositorio de versiones, wiki, tablero de gestión (milestones, issue)
-Slack: medio de comunicación del equipo. En el canal general, se anuncian lo que involucre a todas las células del proyecto. Y cada célula tiene su 
+##Github: contiene el repositorio de versiones, wiki, tablero de gestión (milestones, issue).
+Todas las semanas realizar push del código
+
+##Slack: medio de comunicación del equipo. En el canal general, se anuncian lo que involucre a todas las células del proyecto. Y cada célula tiene su propio canal de slack. En caso de necesitar mas canales de slack, contactar a tu Scrum.
+
+##Drive: por acá se tendrán las carpetas compartidas de la célula. Ejm si perteneces a la célula Backend, tendrás acceso a la carpeta del Drive para compartir info con tu equipo y con el proyecto. Si realizas un nuevo archivo/carpeta, colocar como propietario a trainit.edicion1@gmail.com. En caso de necesitar acceso a otra carpeta o crear nuevas carpetas, contactar a tu Scrum. 
+
+##Figma: acá está el diseño de las pantallas a desarrollar/probar. Colocar como propietario del archivo a trainit.edicion1@gmail.com.  
 
 
 
