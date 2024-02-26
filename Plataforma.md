@@ -1,7 +1,7 @@
 # Plataforma
 El objectivo general de este proyecto es desarrollar la plataforma administrativa y para participantes del proyecto educativo.
 
-# Scope
+# Alcance
 La plataforma estara compuesta por diferentes secciones. 
 
 ## Seccion Administrativa
