@@ -28,24 +28,33 @@ Esta seccion sera un estilo de reddit. En la cual los participantes (y colaborad
 * pais de residencia
 * zona horaria
 * redes sociales profesionales (linkedin, github...)
+* estado (activo, expulsado, inactivo)
+* historico de fecha inicio - fin de participacion
+
+* notas, razon por la cual dejo de estar activo, logros (discutirlo con el equipo, puede ser un flag con una nota)
 
 -------
 # Jerarquia de datos
 
 ## Modulos
 * nombre
+* descripcion
 * notas
 
 ## Proyectos
 * nombre
 * notas
+* descripcion
 
 ## Edicion
 * numero
 * notas
+* descripcion
 
 ## Celulas
 * nombre
+* notas
+* descripcion
 
 
 
