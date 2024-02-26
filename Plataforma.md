@@ -38,6 +38,9 @@ Esta será la sección principal y más importante de la plataforma ya que será
 
 Esta sección será un estilo de reddit. En la cual los participantes (y colaboradores) podrán acceder a diferentes threads/hilos/discusiones de conversación, los cuales tendrán información relevante para el proyecto (videos educativos, discusiones de código, etc). 
 
+# ORGANIGRAMA
+colocar el diagrama (solo células / sin nombres de los participantes)
+
 ------
 
 ## Datos de los Usuarios
@@ -89,24 +92,32 @@ Esta sección será un estilo de reddit. En la cual los participantes (y colabor
 Utilizamos SCRUM. Sprint de 3 semanas. Las "daily" son de 1 vez a la semana, pero los avances realizados se escriben en los issues asignados.  
 
 # Tecnologías utilizadas
-## Backend
+* Backend
 colocar lenguaje
-## Frontend
+* Frontend
 colocar lenguaje
-## servidor
+* Servidor
 
 # Herramientas utilizadas
-##Github: contiene el repositorio de versiones, wiki, tablero de gestión (milestones, issue).
+* Github: contiene el repositorio de versiones, wiki, tablero de gestión (milestones, issue).
 Todas las semanas realizar push del código
 
-##Slack: medio de comunicación del equipo. En el canal general, se anuncian lo que involucre a todas las células del proyecto. Y cada célula tiene su propio canal de slack. En caso de necesitar mas canales de slack, contactar a tu Scrum. En tu usuario de Slack colocar la siguiente descripción: Célula - Cargo - Proyecto, ejm: Backend - JR - Plataforma TrainIt o Backend - Sublider - Plataforma TrainIt o Backend - Senior - Plataforma TrainIt
+* Slack: medio de comunicación del equipo. En el canal general, se anuncian lo que involucre a todas las células del proyecto. Y cada célula tiene su propio canal de slack. En caso de necesitar mas canales de slack, contactar a tu Scrum. En tu usuario de Slack colocar la siguiente descripción: Célula - Cargo - Proyecto, ejm: Backend - JR - Plataforma TrainIt o Backend - Sublider - Plataforma TrainIt o Backend - Senior - Plataforma TrainIt
 
-##Drive: por acá se tendrán las carpetas compartidas de la célula. Ejm si perteneces a la célula Backend, tendrás acceso a la carpeta del Drive para compartir info con tu equipo y con el proyecto. Si realizas un nuevo archivo/carpeta, colocar como propietario a trainit.edicion1@gmail.com. En caso de necesitar acceso a otra carpeta o crear nuevas carpetas, contactar a tu Scrum. 
+* Drive: por acá se tendrán las carpetas compartidas de la célula. Ejm si perteneces a la célula Backend, tendrás acceso a la carpeta del Drive para compartir info con tu equipo y con el proyecto. Si realizas un nuevo archivo/carpeta, colocar como propietario a trainit.edicion1@gmail.com. En caso de necesitar acceso a otra carpeta o crear nuevas carpetas, contactar a tu Scrum. 
 
-##Figma: acá está el diseño de las pantallas a desarrollar/probar. Colocar como propietario del archivo a trainit.edicion1@gmail.com.  
+* Figma: acá está el diseño de las pantallas a desarrollar/probar. Colocar como propietario del archivo a trainit.edicion1@gmail.com.  
 
 
+-------
+# SPRINT
+## SPRINT 1
+###Objetivo del Sprint
+Colocar un resumen del objetivo, cuando definamos el alcance 
 
+Diseño de las pantalla 
+
+![Pantalla Administrativa](https://drive.google.com/file/d/1dxld8Y1P0TbHG4DL2RQRFTqnxP3y4Cdd/view?usp=sharing)
 
 
 
