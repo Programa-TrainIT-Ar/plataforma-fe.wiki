@@ -1,16 +1,16 @@
 # Plataforma
-El objectivo general de este proyecto es desarrollar la plataforma administrativa y para participantes del proyecto educativo.
+El objetivo general de este proyecto es desarrollar la plataforma administrativa y para participantes del proyecto educativo.
 
 # Alcance
-La plataforma estara compuesta por diferentes secciones. 
+La plataforma estará compuesta por diferentes secciones. 
 
-## Seccion Administrativa
-Esta seccion esta enfocada a ser utilizada por el equipo administrativo del proyecto. El objectivo de esta seccion es poder administrar modulos, proyectos  y celulas y a otorgar la posibilidad de asignar participantes a los mismos. Un vez los participantes sean asignados a la celula correspondiente esto proveera acceso a las hilos y conversaciones (ver siguiente seccion) relevantes para la celula a la que se encuentra asignado.
+## Sección Administrativa
+Esta sección esta enfocada a ser utilizada por el equipo administrativo del proyecto. El objetivo de esta sección es poder administrar módulos, proyectos  y células y a otorgar la posibilidad de asignar participantes a los mismos. Un vez los participantes sean asignados a la célula correspondiente esto proveerá acceso a las hilos y conversaciones (ver siguiente sección) relevantes para la célula a la que se encuentra asignado.
 
-## Seccion para participantes
-Esta sera la seccion principal y mas importante de la plataforma ya que sera donde los participantes realizaran la mayor parte de la interaccion. 
+## Sección para participantes
+Esta será la sección principal y mas importante de la plataforma ya que será donde los participantes realizaran la mayor parte de la interacción. 
 
-Esta seccion sera un estilo de reddit. En la cual los participantes (y colaboradores) podran acceder a diferentes threads/hilos/discusiones de conversacion, los cuales tendran informacion relevante para el proyecto (videos educativos, discuciones de codigo, etc). 
+Esta sección será un estilo de reddit. En la cual los participantes (y colaboradores) podrán acceder a diferentes threads/hilos/discusiones de conversación, los cuales tendrán información relevante para el proyecto (videos educativos, discusiones de código, etc). 
 
 ------
 
@@ -19,44 +19,44 @@ Esta seccion sera un estilo de reddit. En la cual los participantes (y colaborad
 * Nombre y apellido
 * fecha de nacimiento
 * email (contacto)
-* telefono
-* descripcion
+* teléfono
+* descripción
 * idiomas (con niveles, experiencia)
-* habilidades tecnicas (con niveles, experiencia, habilidad que quiero mejorar)
+* habilidades técnicas (con niveles, experiencia, habilidad que quiero mejorar)
 * habilidades blandas (con niveles, experiencia, habilidad que quiero mejorar)
-* habilidades tecnicas dichas por la persona(con niveles, experiencia, habilidad que quiero mejorar)
+* habilidades técnicas dichas por la persona(con niveles, experiencia, habilidad que quiero mejorar)
 * habilidades blandas  dichas por la persona (con niveles, experiencia, habilidad que quiero mejorar)
 * hobbies
-* pais de residencia
+* país de residencia
 * zona horaria
-* redes sociales profesionales (linkedin, github...)
+* redes sociales profesionales (LinkedIn, GitHub,...)
 * estado (activo, expulsado, inactivo)
-* historico de fecha inicio - fin de participacion
+* histórico de fecha inicio - fin de participación
 
-* notas, razon por la cual dejo de estar activo, logros (discutirlo con el equipo, puede ser un flag con una nota)
+* notas, razón por la cual dejo de estar activo, logros (discutirlo con el equipo, puede ser un flag con una nota)
 
 -------
-# Jerarquia de datos
+# Jerarquía de datos
 
-## Modulos
+## Módulos
 * nombre
-* descripcion
+* descripción
 * notas
 
 ## Proyectos
 * nombre
 * notas
-* descripcion
+* descripción
 
-## Edicion
+## Edición
 * numero
 * notas
-* descripcion
+* descripción
 
-## Celulas / Departamentos
+## Células / Departamentos
 * nombre
 * notas
-* descripcion
+* descripción
 
 
 
