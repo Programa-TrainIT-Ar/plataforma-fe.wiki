@@ -58,7 +58,9 @@ Esta sección será un estilo de reddit. En la cual los participantes (y colabor
 * notas
 * descripción
 
-
+-------
+# Metodología
+Utilizaremos SCRUM 
 
 
 
