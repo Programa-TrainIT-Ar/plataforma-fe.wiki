@@ -1,13 +1,28 @@
 # Plataforma
+## Objetivos
 El objetivo general de este proyecto es desarrollar la plataforma administrativa y para participantes del programa TrainIt. Con este proyecto, se desarrollará la intranet del programa y tiene como objetivo:
 
-Objetivo Final: centralizar en esta intranet, la comunicación, gestión y administración del programa, en resumen: dejar de utilizar Trello, Drive, Slack, WhatsApp. 
+### Objetivo Final: centralizar en esta intranet, la comunicación, gestión y administración del programa, en resumen: dejar de utilizar Trello, Drive, Slack, WhatsApp. 
  
-Objetivo a medio plazo: desarrollar la sección para participantes.
+### Objetivo a medio plazo: desarrollar la sección para participantes.
 
-Objetivo a corto plazo: desarrollar la sección administrativa
+### Objetivo a corto plazo: desarrollar la sección administrativa
 
-Actualmente estamos cubriendo el objetivo de corto plazo. 
+Actualmente estamos cubriendo el objetivo de **corto plazo**. 
+
+
+## Glosario
+Módulo = Carreras profesionales: ejm Sistemas, Marketing, Educación, etc
+
+Proyectos = los proyectos que tiene el módulo
+
+Edición = es el número de edición que tiene el proyecto. Cada edición tienen un nuevo equipo (Jr: Junior) de trabajo y su propio alcance/objetivo.
+Por ejm, este proyecto actual, es Plataforma TrainIt Edición 1. Si se extiende a más ediciones: tendremos Plataforma Trainit Edición 2, etc.
+
+Cargo = indica si eres el Senior (mentor), sublider (el JR de la célula con mayor experiencia) o participante (el Jr)
+
+Células = departamentos: es tu rol Project Manager, Product Owner, UX, Diseño, RRHH, Backend, Frontend, FullStack, QA, etc.
+
 
 # Alcance
 La plataforma estará compuesta por diferentes secciones. 
@@ -75,13 +90,13 @@ Utilizamos SCRUM. Sprint de 3 semanas. Las "daily" son de 1 vez a la semana, per
 colocar lenguaje
 ## Frontend
 colocar lenguaje
-##servidor
+## servidor
 
 # Herramientas utilizadas
 ##Github: contiene el repositorio de versiones, wiki, tablero de gestión (milestones, issue).
 Todas las semanas realizar push del código
 
-##Slack: medio de comunicación del equipo. En el canal general, se anuncian lo que involucre a todas las células del proyecto. Y cada célula tiene su propio canal de slack. En caso de necesitar mas canales de slack, contactar a tu Scrum.
+##Slack: medio de comunicación del equipo. En el canal general, se anuncian lo que involucre a todas las células del proyecto. Y cada célula tiene su propio canal de slack. En caso de necesitar mas canales de slack, contactar a tu Scrum. En tu usuario de Slack colocar la siguiente descripción: Célula - Cargo - Proyecto, ejm: Backend - JR - Plataforma TrainIt o Backend - Sublider - Plataforma TrainIt o Backend - Senior - Plataforma TrainIt
 
 ##Drive: por acá se tendrán las carpetas compartidas de la célula. Ejm si perteneces a la célula Backend, tendrás acceso a la carpeta del Drive para compartir info con tu equipo y con el proyecto. Si realizas un nuevo archivo/carpeta, colocar como propietario a trainit.edicion1@gmail.com. En caso de necesitar acceso a otra carpeta o crear nuevas carpetas, contactar a tu Scrum. 
 
