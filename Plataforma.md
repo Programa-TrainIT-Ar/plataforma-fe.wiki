@@ -13,7 +13,9 @@ Esta sera la seccion principal y mas importante de la plataforma ya que sera don
 Esta seccion sera un estilo de reddit. En la cual los participantes (y colaboradores) podran acceder a diferentes threads/hilos/discusiones de conversacion, los cuales tendran informacion relevante para el proyecto (videos educativos, discuciones de codigo, etc). 
 
 ------
+
 ## Datos de los Usuarios
+
 * Nombre y apellido
 * fecha de nacimiento
 * email (contacto)
@@ -27,11 +29,23 @@ Esta seccion sera un estilo de reddit. En la cual los participantes (y colaborad
 * zona horaria
 * redes sociales profesionales (linkedin, github...)
 
+-------
+# Jerarquia de datos
 
-proyectos
+## Modulos
+* nombre
+* notas
 
-celulas
+## Proyectos
+* nombre
+* notas
 
+## Edicion
+* numero
+* notas
+
+## Celulas
+* nombre
 
 
 
