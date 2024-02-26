@@ -53,7 +53,7 @@ Esta seccion sera un estilo de reddit. En la cual los participantes (y colaborad
 * notas
 * descripcion
 
-## Celulas
+## Celulas / Departamentos
 * nombre
 * notas
 * descripcion
