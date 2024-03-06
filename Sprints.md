@@ -1,4 +1,4 @@
-# SPRINT 1
+# Sprint 1
 ## Objetivo del Sprint
 Colocar un resumen del objetivo, cuando definamos el alcance 
 
