@@ -1,3 +1,3 @@
-BE -> Backend
-FE -> Frontend
-API -> aplicacion 
+* BE -> Backend
+* FE -> Frontend
+* API -> aplicacion 
