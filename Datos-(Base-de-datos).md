@@ -36,10 +36,10 @@
 
 ## Edición
 * numero
-* notas
+* notas (informacion que complemente la informacion)
 * descripción
 
 ## Células / Departamentos
 * nombre
-* notas
+* notas (informacion que complemente la informacion)
 * descripción
