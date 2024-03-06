@@ -61,16 +61,3 @@ Todas las semanas realizar push del código
 * Drive: por acá se tendrán las carpetas compartidas de la célula. Ejm si perteneces a la célula Backend, tendrás acceso a la carpeta del Drive para compartir info con tu equipo y con el proyecto. Si realizas un nuevo archivo/carpeta, colocar como propietario a trainit.edicion1@gmail.com. En caso de necesitar acceso a otra carpeta o crear nuevas carpetas, contactar a tu Scrum. 
 
 * Figma: acá está el diseño de las pantallas a desarrollar/probar. Colocar como propietario del archivo a trainit.edicion1@gmail.com.  
-
-
--------
-# SPRINT
-## SPRINT 1
-### Objetivo del Sprint
-Colocar un resumen del objetivo, cuando definamos el alcance 
-
-Pantalla Administrativa
-
-![sp1](https://github.com/Programa-TrainIT-Ar/plataforma/assets/140674082/eeb96751-1b54-4116-9e64-3918a0ae8e42)
-
-
