@@ -41,52 +41,6 @@ Esta sección será un estilo de reddit. En la cual los participantes (y colabor
 # ORGANIGRAMA
 colocar el diagrama (solo células / sin nombres de los participantes)
 
-------
-
-## Datos de los Usuarios
-
-* Nombre y apellido
-* fecha de nacimiento
-* email (contacto)
-* teléfono (WhatsApp)
-* descripción
-* idiomas (con niveles, experiencia)
-* habilidades técnicas (con niveles, experiencia, habilidad que quiero mejorar)
-* habilidades blandas (con niveles, experiencia, habilidad que quiero mejorar)
-* habilidades técnicas dichas por la persona(con niveles, experiencia, habilidad que quiero mejorar)
-* habilidades blandas  dichas por la persona (con niveles, experiencia, habilidad que quiero mejorar)
-* hobbies
-* país de residencia
-* zona horaria
-* redes sociales profesionales (LinkedIn, GitHub,...)
-* estado (activo, expulsado, inactivo)
-* histórico de fecha inicio - fin de participación
-
-* notas, razón por la cual dejo de estar activo, logros (discutirlo con el equipo, puede ser un flag con una nota, ejm encontró trabajo si/no)
-
--------
-# Jerarquía de datos
-
-## Módulos
-* nombre
-* descripción
-* notas
-
-## Proyectos
-* nombre
-* notas
-* descripción
-
-## Edición
-* numero
-* notas
-* descripción
-
-## Células / Departamentos
-* nombre
-* notas
-* descripción
-
 -------
 # Metodología
 Utilizamos SCRUM. Sprint de 3 semanas. Las "daily" son de 1 vez a la semana, pero los avances realizados se escriben en los issues asignados.  
