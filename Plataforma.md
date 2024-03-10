@@ -43,7 +43,7 @@ colocar el diagrama (solo células / sin nombres de los participantes)
 
 -------
 # Metodología
-Utilizamos SCRUM. Sprint de 3 semanas. Las "daily" son de 1 vez a la semana, pero los avances realizados se escriben en los issues asignados.  
+Utilizamos SCRUM. Sprint de 3 semanas. Las "daily" son de 1 vez a la semana, pero los avances realizados se escriben en los issues asignados. Por favor actualizar la lista de tareas realizadas constantemente (checkboxes en las issues). Y por favor agregar un comentario diciendo que se hizo una vez a la semana (en caso de no haber avanzado por motivos personales, tambien es valido. Pero es importante escribir el porque para poder hacer seguimiento del avance de las personas y del proyecto).
 
 # Tecnologías utilizadas
 * Backend
