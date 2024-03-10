@@ -22,7 +22,7 @@ TypeScript es un superconjunto de JavaScript que agrega tipado estático opciona
 **Tipo de soporte para bibliotecas y frameworks**: TypeScript cuenta con una amplia comunidad y un sólido soporte para bibliotecas y frameworks, lo que facilita la integración con otras herramientas y bibliotecas utilizadas en el proyecto.
  Generación de archivos de definición de tipo (typings): TypeScript genera automáticamente archivos de definición de tipo (.d.ts) que proporcionan información sobre la forma de las API externas, lo que facilita la integración con bibliotecas JavaScript existentes.
 
-# Datos sobre como ejecutar el proyecto
+# Como ejecutar el proyecto
 Para ejecutar el proyecto es necesario tener [Node](https://nodejs.org/en) instalado, se recomienda utilizar NVM (Node version control) [windows](https://github.com/coreybutler/nvm-windows) o [MAC/Linux](https://github.com/nvm-sh/nvm).
 
 Una vez instalado NPM es necesario instalar las dependencias del proyecto `npm i`. 
