@@ -1,5 +1,3 @@
-------
-
 ## Datos de los Usuarios
 
 * Nombre y apellido
