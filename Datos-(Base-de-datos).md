@@ -41,3 +41,4 @@
 * nombre
 * notas (informacion que complemente la informacion)
 * descripción
+* url del repositorio
