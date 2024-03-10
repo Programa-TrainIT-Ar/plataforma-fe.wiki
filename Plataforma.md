@@ -49,7 +49,7 @@ Utilizamos SCRUM. Sprint de 3 semanas. Las "daily" son de 1 vez a la semana, per
 * Backend
 Python y Django
 * Frontend
-React, Typescripty, [Nextjs](https://nextjs.org/docs) y [Redux toolkit](https://redux-toolkit.js.org/)
+React, Typescript, [Nextjs](https://nextjs.org/docs) y [Redux toolkit](https://redux-toolkit.js.org/)
 
 # Herramientas utilizadas
 * Github: contiene el repositorio de versiones, wiki, tablero de gestión (milestones, issue).
