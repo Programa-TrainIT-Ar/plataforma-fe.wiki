@@ -30,3 +30,13 @@ Una vez instalado NPM es necesario instalar las dependencias del proyecto `npm i
 Para correr el proyecto es necesario ejecutar 2 comandos.
 1. `npm run mockServer`: Este comando corre el servidor de mocks el cual se utilizara para trabajar en paralelo con el BE. A medida que el BE este disponible este comando no hara falta
 2. `npm start`: Corre el servidor de nextjs en modo dev.
+
+# Metodologia de trabajo
+El programa esta organizado en Milestones, Issues y tasks. Milestones son entregables grandes que contiene multiple Issues las cuales a su vez contiene multiple tareas. 
+Un vez por sprint se realizara un sprint planning en el cual discutiremos las tareas a trabajar en el sprint, aclarar dudas sobre las mismas, discutir detalles faltantes y asignarlas a las personas responsables. 
+El responsable de cada tarea tiene la responsabilidad de crear una rama (branch) para la issue a trabajar. Esto se puede hacer utilizando git cli, github app o desde github directamente.
+
+<img width="797" alt="Screenshot 2024-03-10 114317" src="https://github.com/Programa-TrainIT-Ar/plataforma-fe/assets/140674082/b9d60b7a-be29-4880-b524-3ad4cc952bd0">
+
+
+
