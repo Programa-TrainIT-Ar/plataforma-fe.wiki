@@ -47,10 +47,9 @@ Utilizamos SCRUM. Sprint de 3 semanas. Las "daily" son de 1 vez a la semana, per
 
 # Tecnologías utilizadas
 * Backend
-colocar lenguaje
+Python y Django
 * Frontend
-colocar lenguaje
-* Servidor
+React, Typescripty, [Nextjs](https://nextjs.org/docs) y [Redux toolkit](https://redux-toolkit.js.org/)
 
 # Herramientas utilizadas
 * Github: contiene el repositorio de versiones, wiki, tablero de gestión (milestones, issue).
