@@ -38,8 +38,8 @@ Esta será la sección principal y más importante de la plataforma ya que será
 
 Esta sección será un estilo de reddit. En la cual los participantes (y colaboradores) podrán acceder a diferentes threads/hilos/discusiones de conversación, los cuales tendrán información relevante para el proyecto (videos educativos, discusiones de código, etc). 
 
-# ORGANIGRAMA
-colocar el diagrama (solo células / sin nombres de los participantes)
+# Organigrama
+![Foto Organigrama Github](https://github.com/Programa-TrainIT-Ar/plataforma-fe/assets/140674082/e7a299e2-1f0e-41cd-af48-fa8d316ad049)
 
 -------
 # Metodología
