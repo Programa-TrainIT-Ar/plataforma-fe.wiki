@@ -38,5 +38,7 @@ El responsable de cada tarea tiene la responsabilidad de crear una rama (branch)
 
 <img width="797" alt="Screenshot 2024-03-10 114317" src="https://github.com/Programa-TrainIT-Ar/plataforma-fe/assets/140674082/b9d60b7a-be29-4880-b524-3ad4cc952bd0">
 
+## **NOTA IMPORTANTE - METODOLOGIA**
+Es obligatorio (a menos que haya una razon justificada) agregar una vez a la semana un comentario en la issue asignada y explicar cual es el progreso de la misma. De esta manera se podra hacer seguimiento del avance y se otorgaran los certificados de participacion.
 
 
