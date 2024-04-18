@@ -1,6 +1,4 @@
-## **FAQ**
-
-**Más info sobre el Programa TrainIT**
+## Más info sobre el Programa TrainIT
 
 "TrainIT es un programa educativo y comunidad de prácticas profesionales gratuitas, que ofrece ganar experiencia a través del desarrollo de proyectos reales (sin fines comerciales), armado de portafolio y capacitación organizacional con la ayuda de profesionales seniors. El objetivo es que los participantes amplíen su portafolios con estas prácticas y mejoren su perfil profesional frente a las empresas del mercado y así logren encontrar su primer empleo o un mejor empleo en su rubro.
 https://www.linkedin.com/in/programa-trainit-65aa7028a/ 
