@@ -3,7 +3,7 @@
 "TrainIT es un programa educativo y comunidad de prácticas profesionales gratuitas, que ofrece ganar experiencia a través del desarrollo de proyectos reales (sin fines comerciales), armado de portafolio y capacitación organizacional con la ayuda de profesionales seniors. El objetivo es que los participantes amplíen su portafolios con estas prácticas y mejoren su perfil profesional frente a las empresas del mercado y así logren encontrar su primer empleo o un mejor empleo en su rubro.
 https://www.linkedin.com/in/programa-trainit-65aa7028a/ 
 
-¿Cuándo comienza?	
+## ¿Cuándo comienza?	
 
 Hola Mauricio, la 1era edición ya finalizó, la convocatoria a la edición #2 está estimada a comenzar alrededor del 01/05/24 y la 2da edición está pautada comenzar a finales de mayo 2024.
 
