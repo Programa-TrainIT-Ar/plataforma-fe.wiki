@@ -24,6 +24,7 @@ Edición = Es el número de edición que tiene los proyectos. Cada edición tien
 ejm, este proyecto actual, es Plataforma TrainIt Edición 1. Si se extiende a más ediciones: tendremos Plataforma Trainit Edición 2, etc.
 
 Células = departamentos: es tu rol Project Manager, Product Owner, UX, Diseño, RRHH, Backend, Frontend, FullStack, QA, etc.
+
 Cargo = indica si eres el Senior (mentor), sublider (el JR de la célula con mayor experiencia) o participante (el Jr)
 
 # Alcance
