@@ -15,15 +15,15 @@ Desarrollar la sección administrativa
 
 
 ## Glosario
+
 Módulo = Carreras profesionales: ejm Sistemas, Marketing, Educación, etc
 
-Proyectos = Son los proyectos que se estan ejectutando en el programa y pertenece a uno o varios modulos
+Proyectos = Son los proyectos que se están ejecutando en el programa y pertenece a uno o varios módulos
 
-Edición = Es el número de edición que tiene los proyectos. Cada edición tienen un nuevo equipo (Jr: Junior) de trabajo y su propio alcance/objetivo.
-Por ejm, este proyecto actual, es Plataforma TrainIt Edición 1. Si se extiende a más ediciones: tendremos Plataforma Trainit Edición 2, etc.
+Edición = Es el número de edición que tiene los proyectos. Cada edición tiene un nuevo equipo (Jr: Junior) de trabajo y su propio alcance/objetivo. Por 
+ejm, este proyecto actual, es Plataforma TrainIt Edición 1. Si se extiende a más ediciones: tendremos Plataforma Trainit Edición 2, etc.
 
 Células = departamentos: es tu rol Project Manager, Product Owner, UX, Diseño, RRHH, Backend, Frontend, FullStack, QA, etc.
-
 Cargo = indica si eres el Senior (mentor), sublider (el JR de la célula con mayor experiencia) o participante (el Jr)
 
 # Alcance
