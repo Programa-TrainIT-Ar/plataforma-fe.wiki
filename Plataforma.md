@@ -52,10 +52,13 @@ El proyecto esta organizado en Milestones, Issues y Tasks.
 
 
 # Tecnologías utilizadas
-* Backend
-Python y Django
 * Frontend
 React, Typescript, [Nextjs](https://nextjs.org/docs) y [Redux toolkit](https://redux-toolkit.js.org/)
+* Backend
+Python y Django
+* BD
+PostgreSQL
+
 
 # Herramientas utilizadas
 * Github: contiene el repositorio de versiones, wiki, tablero de gestión (milestones, issue).
