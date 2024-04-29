@@ -36,6 +36,8 @@
 * numero
 * notas (informacion que complemente la informacion)
 * descripción
+- fecha inicio
+- fecha fin
 
 ## Células / Departamentos
 * nombre
